@@ -1,0 +1,72 @@
+/* .iteem {
+  background-color: aquamarine;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 10px;
+  transition: all 1s ease;
+  text-align: center;
+  width: 400px;
+  margin: 20px auto;
+} */
+
+
+
+
+
+
+
+
+
+.item{
+  position: relative;
+}
+.item img{
+ cursor: pointer;
+}
+.item .caption{
+ position: absolute;
+ bottom: 10%;
+ left: 10%;
+ pointer-events: none;
+ background-color: #2621315c;
+ text-align: center;
+  width: 80%;
+  border-radius: 10px 0 10px 0;
+  padding: 10px;
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.5s ease;
+}
+
+.item:hover .caption{
+  opacity: 1;
+  transform: translateY(-30px);
+} 
+/* light-contanier */
+.light-contanier{
+  position: fixed;
+  inset: 0;
+  background-color:rgba(0, 0, 0, 0.623);
+
+}
+
+
+.light-contanier .box-contanier{
+  width: 50%;
+  height: 80vh;
+  background: url(../img/avatar-3.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.light-contanier .box-contanier i{
+  font-size: 30px;
+  cursor: pointer;
+  margin: 10px;
+}
+.light-contanier .box-contanier #closIcon{
+  position: absolute;
+  top: 0;
+  right: 0;
+}
